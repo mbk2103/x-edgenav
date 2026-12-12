@@ -1,0 +1,32 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments & IDEs
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+
+# Experiment outputs & large model weights
+/outputs/
+/outputs_*/
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.zip
+/mock_rugd/
+
+# Datasets & local environment secrets
+/data/
+/RUGD/
+.env
+*.log

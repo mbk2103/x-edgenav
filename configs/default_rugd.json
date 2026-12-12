@@ -1,0 +1,48 @@
+{
+  "data": {
+    "num_classes": 25,
+    "ignore_index": 0,
+    "image_size": [512, 512],
+    "max_samples": null,
+    "val_ratio": 0.2,
+    "search_dirs": [
+      "/kaggle/input",
+      "./RUGD",
+      "./data/RUGD",
+      "/content/RUGD",
+      "./rugd_dataset"
+    ]
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "num_workers": 4,
+    "device": "auto",
+    "epochs": 25,
+    "warmup_epochs": 2,
+    "learning_rate": 0.0003,
+    "min_learning_rate": 0.000001,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.05,
+    "early_stopping_patience": 6,
+    "log_interval_batches": 100,
+    "model_lrs": {
+      "DeepLabV3Plus_MobileNetV2": 0.0003,
+      "FPN_EfficientNetB0": 0.0003,
+      "DeepLabV3_MobileViT_Small": 0.0002,
+      "SegFormer_B0": 0.00015
+    }
+  },
+  "target_models": [
+    "DeepLabV3Plus_MobileNetV2",
+    "FPN_EfficientNetB0",
+    "DeepLabV3_MobileViT_Small",
+    "SegFormer_B0"
+  ],
+  "output": {
+    "save_dir": "./outputs_x_edgenav",
+    "fig_dir": "./outputs_x_edgenav/figures",
+    "xai_num_samples": 5
+  }
+}
